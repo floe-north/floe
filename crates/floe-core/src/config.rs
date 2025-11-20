@@ -71,3 +71,4 @@ impl FloeConfig {
         self
     }
 }
+// latency budget: ~50ms per hop
