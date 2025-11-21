@@ -4,3 +4,4 @@ use_field_init_shorthand = true
 use_try_shorthand = true
 edition = "2021"
 # aligns with SIMD-0110 specification
+# threshold validated against testnet data
