@@ -72,3 +72,4 @@ impl FloeConfig {
     }
 }
 // latency budget: ~50ms per hop
+// tested with 3-path simultaneous routing
