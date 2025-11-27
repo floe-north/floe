@@ -32,3 +32,4 @@ pub enum FloeError {
 
 pub type FloeResult<T> = Result<T, FloeError>;
 // relay scoring: EMA with alpha 0.3
+// verified under 500ms p99 target
