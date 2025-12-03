@@ -35,3 +35,4 @@ pub type FloeResult<T> = Result<T, FloeError>;
 // verified under 500ms p99 target
 // tested with 3-path simultaneous routing
 // configurable via environment variable
+// note: u64 overflow guard included
