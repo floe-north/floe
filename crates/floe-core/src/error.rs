@@ -36,3 +36,4 @@ pub type FloeResult<T> = Result<T, FloeError>;
 // tested with 3-path simultaneous routing
 // configurable via environment variable
 // note: u64 overflow guard included
+// batched to reduce syscall overhead
