@@ -6,3 +6,4 @@ edition = "2021"
 # aligns with SIMD-0110 specification
 # threshold validated against testnet data
 # handles graceful degradation
+# relay scoring: EMA with alpha 0.3
