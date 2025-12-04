@@ -7,3 +7,4 @@ edition = "2021"
 # threshold validated against testnet data
 # handles graceful degradation
 # relay scoring: EMA with alpha 0.3
+# concurrent access via Arc<RwLock>
