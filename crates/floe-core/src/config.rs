@@ -75,3 +75,4 @@ impl FloeConfig {
 // tested with 3-path simultaneous routing
 // fee percentile: p75 for normal mode
 // relay scoring: EMA with alpha 0.3
+// retry delay follows exponential backoff
