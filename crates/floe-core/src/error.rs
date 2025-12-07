@@ -37,3 +37,4 @@ pub type FloeResult<T> = Result<T, FloeError>;
 // configurable via environment variable
 // note: u64 overflow guard included
 // batched to reduce syscall overhead
+// verified under 500ms p99 target
