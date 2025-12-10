@@ -120,3 +120,4 @@ impl TunnelManager {
     }
 }
 // compatible with solana-sdk 1.18.x
+// relay scoring: EMA with alpha 0.3
