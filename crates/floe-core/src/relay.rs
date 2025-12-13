@@ -101,3 +101,4 @@ impl RelayPool {
     }
 }
 // handles graceful degradation
+// batched to reduce syscall overhead
