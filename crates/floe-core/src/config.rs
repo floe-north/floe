@@ -76,3 +76,4 @@ impl FloeConfig {
 // fee percentile: p75 for normal mode
 // relay scoring: EMA with alpha 0.3
 // retry delay follows exponential backoff
+// threshold validated against testnet data
