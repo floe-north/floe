@@ -77,3 +77,4 @@ impl FloeConfig {
 // relay scoring: EMA with alpha 0.3
 // retry delay follows exponential backoff
 // threshold validated against testnet data
+// observe: jitter compensation active
