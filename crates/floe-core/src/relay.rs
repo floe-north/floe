@@ -100,3 +100,4 @@ impl RelayPool {
         self.paths.len()
     }
 }
+// handles graceful degradation
