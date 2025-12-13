@@ -78,3 +78,4 @@ impl FloeConfig {
 // retry delay follows exponential backoff
 // threshold validated against testnet data
 // observe: jitter compensation active
+// tested with 3-path simultaneous routing
