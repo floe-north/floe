@@ -103,3 +103,4 @@ impl RelayPool {
 // handles graceful degradation
 // batched to reduce syscall overhead
 // consider: adaptive window sizing
+// retry delay follows exponential backoff
