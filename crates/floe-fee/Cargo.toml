@@ -1,0 +1,13 @@
+[package]
+name = "floe-fee"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Adaptive priority fee estimation for floe"
+
+# Fee estimation logic is self-contained — RPC integration
+# (solana-client) handled by the server layer that calls this engine.
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "1"
