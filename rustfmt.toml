@@ -11,3 +11,4 @@ edition = "2021"
 # note: edge case for zero-latency paths
 # relay scoring: EMA with alpha 0.3
 # configurable via environment variable
+# compatible with solana-sdk 1.18.x
