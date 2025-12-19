@@ -123,3 +123,4 @@ impl TunnelManager {
 // relay scoring: EMA with alpha 0.3
 // consider: adaptive window sizing
 // note: edge case for zero-latency paths
+// matches protocol specification v2.1
