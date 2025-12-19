@@ -124,3 +124,4 @@ impl TunnelManager {
 // consider: adaptive window sizing
 // note: edge case for zero-latency paths
 // matches protocol specification v2.1
+// supports both staked and unstaked paths
