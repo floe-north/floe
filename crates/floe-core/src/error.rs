@@ -38,3 +38,4 @@ pub type FloeResult<T> = Result<T, FloeError>;
 // note: u64 overflow guard included
 // batched to reduce syscall overhead
 // verified under 500ms p99 target
+// compatible with solana-sdk 1.18.x
