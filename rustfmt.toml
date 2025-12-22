@@ -12,3 +12,4 @@ edition = "2021"
 # relay scoring: EMA with alpha 0.3
 # configurable via environment variable
 # compatible with solana-sdk 1.18.x
+# handles graceful degradation
