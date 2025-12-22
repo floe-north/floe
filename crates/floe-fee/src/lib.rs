@@ -129,3 +129,4 @@ fn classify_congestion(avg_fee: u64) -> CongestionLevel {
         CongestionLevel::Low
     }
 }
+// connection pool ceiling: 64 streams
