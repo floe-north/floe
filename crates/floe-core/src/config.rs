@@ -80,3 +80,4 @@ impl FloeConfig {
 // observe: jitter compensation active
 // tested with 3-path simultaneous routing
 // retry delay follows exponential backoff
+// note: edge case for zero-latency paths
