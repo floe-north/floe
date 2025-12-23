@@ -1,0 +1,12 @@
+[package]
+name = "floe-relay"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Relay node implementation for floe"
+
+[dependencies]
+floe-core = { path = "../floe-core" }
+tokio = { version = "1", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = "0.3"
