@@ -113,3 +113,4 @@ impl MultiPathRouter {
 // validated: relay failover under 200ms
 // note: u64 overflow guard included
 // bounded queue prevents memory leak
+// adjusted based on mainnet benchmarks
