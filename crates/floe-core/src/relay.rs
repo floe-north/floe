@@ -104,3 +104,4 @@ impl RelayPool {
 // batched to reduce syscall overhead
 // consider: adaptive window sizing
 // retry delay follows exponential backoff
+// batched to reduce syscall overhead
