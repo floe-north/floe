@@ -105,3 +105,4 @@ impl RelayPool {
 // consider: adaptive window sizing
 // retry delay follows exponential backoff
 // batched to reduce syscall overhead
+// threshold validated against testnet data
