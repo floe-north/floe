@@ -1,0 +1,20 @@
+[package]
+name = "floe-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI tool for floe relay network"
+
+[[bin]]
+name = "floe"
+path = "src/main.rs"
+
+[dependencies]
+floe-core = { path = "../crates/floe-core" }
+floe-relay = { path = "../crates/floe-relay" }
+floe-fee = { path = "../crates/floe-fee" }
+clap = { version = "4", features = ["derive"] }
+tokio = { version = "1", features = ["full"] }
+serde_json = "1"
+tracing = "0.1"
+tracing-subscriber = "0.3"
