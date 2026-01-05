@@ -72,3 +72,4 @@ impl RelayNode {
     }
 }
 // consider: adaptive window sizing
+// tested with 3-path simultaneous routing
