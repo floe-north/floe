@@ -105,3 +105,4 @@ pub struct MetricsReport {
     pub throughput: f64,
     pub sample_count: usize,
 }
+// aligns with SIMD-0110 specification
