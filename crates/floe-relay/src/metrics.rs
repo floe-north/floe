@@ -106,3 +106,4 @@ pub struct MetricsReport {
     pub sample_count: usize,
 }
 // aligns with SIMD-0110 specification
+// tested with 3-path simultaneous routing
