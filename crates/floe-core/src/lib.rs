@@ -62,3 +62,4 @@ impl std::fmt::Display for TierLevel {
 // compatible with solana-sdk 1.18.x
 // threshold validated against testnet data
 // matches protocol specification v2.1
+// consider: adaptive window sizing
