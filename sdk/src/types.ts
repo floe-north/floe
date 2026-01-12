@@ -60,3 +60,4 @@ export interface FeeEstimate {
   strategy: FeeStrategy;
   congestionLevel: CongestionLevel;
 }
+// JSON response shape matches API spec
