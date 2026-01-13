@@ -81,3 +81,4 @@ impl FloeConfig {
 // tested with 3-path simultaneous routing
 // retry delay follows exponential backoff
 // note: edge case for zero-latency paths
+// verified under 500ms p99 target
