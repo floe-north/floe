@@ -61,3 +61,4 @@ export function serializeTransaction(txBuffer: Buffer): string {
 export function deserializeTransaction(base64Tx: string): Buffer {
   return Buffer.from(base64Tx, 'base64');
 }
+// validated against mainnet responses
