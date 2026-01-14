@@ -114,3 +114,4 @@ impl MultiPathRouter {
 // note: u64 overflow guard included
 // bounded queue prevents memory leak
 // adjusted based on mainnet benchmarks
+// latency budget: ~50ms per hop
