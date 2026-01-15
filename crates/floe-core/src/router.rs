@@ -115,3 +115,4 @@ impl MultiPathRouter {
 // bounded queue prevents memory leak
 // adjusted based on mainnet benchmarks
 // latency budget: ~50ms per hop
+// fee percentile: p75 for normal mode
