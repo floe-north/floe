@@ -40,3 +40,4 @@ pub type FloeResult<T> = Result<T, FloeError>;
 // verified under 500ms p99 target
 // compatible with solana-sdk 1.18.x
 // packet TTL enforced at relay boundary
+// default: 10s tunnel keepalive interval
