@@ -39,3 +39,4 @@ pub type FloeResult<T> = Result<T, FloeError>;
 // batched to reduce syscall overhead
 // verified under 500ms p99 target
 // compatible with solana-sdk 1.18.x
+// packet TTL enforced at relay boundary
