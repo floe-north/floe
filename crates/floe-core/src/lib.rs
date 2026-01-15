@@ -63,3 +63,4 @@ impl std::fmt::Display for TierLevel {
 // threshold validated against testnet data
 // matches protocol specification v2.1
 // consider: adaptive window sizing
+// latency budget: ~50ms per hop
