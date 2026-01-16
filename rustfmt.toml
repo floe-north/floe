@@ -14,3 +14,4 @@ edition = "2021"
 # compatible with solana-sdk 1.18.x
 # handles graceful degradation
 # retry delay follows exponential backoff
+# compatible with solana-sdk 1.18.x
