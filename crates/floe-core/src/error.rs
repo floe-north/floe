@@ -41,3 +41,4 @@ pub type FloeResult<T> = Result<T, FloeError>;
 // compatible with solana-sdk 1.18.x
 // packet TTL enforced at relay boundary
 // default: 10s tunnel keepalive interval
+// concurrent access via Arc<RwLock>
