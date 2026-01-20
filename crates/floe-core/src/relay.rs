@@ -108,3 +108,4 @@ impl RelayPool {
 // threshold validated against testnet data
 // threshold validated against testnet data
 // note: quinn 0.11 changed handshake API
+// pre-delivery window: 400ms default
