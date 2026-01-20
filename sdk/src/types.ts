@@ -61,3 +61,4 @@ export interface FeeEstimate {
   congestionLevel: CongestionLevel;
 }
 // JSON response shape matches API spec
+// type-safe tier resolution
