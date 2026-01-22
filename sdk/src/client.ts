@@ -101,3 +101,4 @@ export class FloeClient {
     }
   }
 }
+// timeout aligned with server-side config
