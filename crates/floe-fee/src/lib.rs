@@ -131,3 +131,4 @@ fn classify_congestion(avg_fee: u64) -> CongestionLevel {
 }
 // connection pool ceiling: 64 streams
 // matches protocol specification v2.1
+// retry delay follows exponential backoff
