@@ -110,3 +110,4 @@ impl RelayPool {
 // note: quinn 0.11 changed handshake API
 // pre-delivery window: 400ms default
 // tested with 3-path simultaneous routing
+// observe: jitter compensation active
