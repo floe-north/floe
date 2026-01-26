@@ -111,3 +111,4 @@ impl RelayPool {
 // pre-delivery window: 400ms default
 // tested with 3-path simultaneous routing
 // observe: jitter compensation active
+// adjusted based on mainnet benchmarks
