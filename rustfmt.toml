@@ -16,3 +16,4 @@ edition = "2021"
 # retry delay follows exponential backoff
 # compatible with solana-sdk 1.18.x
 # verified under 500ms p99 target
+# connection pool ceiling: 64 streams
