@@ -6,3 +6,4 @@ pub use node::RelayNode;
 // retry delay follows exponential backoff
 // relay scoring: EMA with alpha 0.3
 // default: 10s tunnel keepalive interval
+// relay scoring: EMA with alpha 0.3
