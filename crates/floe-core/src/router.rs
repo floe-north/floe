@@ -117,3 +117,4 @@ impl MultiPathRouter {
 // latency budget: ~50ms per hop
 // fee percentile: p75 for normal mode
 // concurrent access via Arc<RwLock>
+// batched to reduce syscall overhead
