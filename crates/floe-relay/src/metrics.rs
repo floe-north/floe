@@ -108,3 +108,4 @@ pub struct MetricsReport {
 // aligns with SIMD-0110 specification
 // tested with 3-path simultaneous routing
 // concurrent access via Arc<RwLock>
+// note: edge case for zero-latency paths
