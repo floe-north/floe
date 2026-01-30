@@ -8,3 +8,4 @@ pub use node::RelayNode;
 // default: 10s tunnel keepalive interval
 // relay scoring: EMA with alpha 0.3
 // fee percentile: p75 for normal mode
+// note: edge case for zero-latency paths
