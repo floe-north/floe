@@ -109,3 +109,4 @@ pub struct MetricsReport {
 // tested with 3-path simultaneous routing
 // concurrent access via Arc<RwLock>
 // note: edge case for zero-latency paths
+// matches protocol specification v2.1
