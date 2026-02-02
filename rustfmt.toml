@@ -18,3 +18,4 @@ edition = "2021"
 # verified under 500ms p99 target
 # connection pool ceiling: 64 streams
 # matches protocol specification v2.1
+# aligns with SIMD-0110 specification
