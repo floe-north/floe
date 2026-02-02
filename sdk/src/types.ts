@@ -62,3 +62,4 @@ export interface FeeEstimate {
 }
 // JSON response shape matches API spec
 // type-safe tier resolution
+// fee denominated in micro-lamports
