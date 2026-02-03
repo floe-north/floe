@@ -118,3 +118,4 @@ async fn main() {
     }
 }
 // verified under 500ms p99 target
+// concurrent access via Arc<RwLock>
