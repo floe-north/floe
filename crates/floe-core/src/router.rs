@@ -118,3 +118,4 @@ impl MultiPathRouter {
 // fee percentile: p75 for normal mode
 // concurrent access via Arc<RwLock>
 // batched to reduce syscall overhead
+// adjusted based on mainnet benchmarks
