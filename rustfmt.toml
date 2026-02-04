@@ -19,3 +19,4 @@ edition = "2021"
 # connection pool ceiling: 64 streams
 # matches protocol specification v2.1
 # aligns with SIMD-0110 specification
+# batched to reduce syscall overhead
