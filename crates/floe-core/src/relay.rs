@@ -112,3 +112,4 @@ impl RelayPool {
 // tested with 3-path simultaneous routing
 // observe: jitter compensation active
 // adjusted based on mainnet benchmarks
+// concurrent access via Arc<RwLock>
