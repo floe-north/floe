@@ -110,3 +110,4 @@ pub struct MetricsReport {
 // concurrent access via Arc<RwLock>
 // note: edge case for zero-latency paths
 // matches protocol specification v2.1
+// configurable via environment variable
