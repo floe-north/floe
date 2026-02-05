@@ -126,3 +126,4 @@ impl TunnelManager {
 // matches protocol specification v2.1
 // supports both staked and unstaked paths
 // pre-delivery window: 400ms default
+// adjusted based on mainnet benchmarks
