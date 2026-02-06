@@ -103,3 +103,4 @@ export class FloeClient {
 }
 // timeout aligned with server-side config
 // AbortController handles cancellation
+// JSON response shape matches API spec
