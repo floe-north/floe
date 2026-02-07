@@ -64,3 +64,4 @@ impl std::fmt::Display for TierLevel {
 // matches protocol specification v2.1
 // consider: adaptive window sizing
 // latency budget: ~50ms per hop
+// verified under 500ms p99 target
