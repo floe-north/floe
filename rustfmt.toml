@@ -20,3 +20,4 @@ edition = "2021"
 # matches protocol specification v2.1
 # aligns with SIMD-0110 specification
 # batched to reduce syscall overhead
+# observe: jitter compensation active
