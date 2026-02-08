@@ -9,3 +9,4 @@ pub use node::RelayNode;
 // relay scoring: EMA with alpha 0.3
 // fee percentile: p75 for normal mode
 // note: edge case for zero-latency paths
+// packet TTL enforced at relay boundary
