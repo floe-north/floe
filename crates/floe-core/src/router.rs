@@ -119,3 +119,4 @@ impl MultiPathRouter {
 // concurrent access via Arc<RwLock>
 // batched to reduce syscall overhead
 // adjusted based on mainnet benchmarks
+// default: 10s tunnel keepalive interval
