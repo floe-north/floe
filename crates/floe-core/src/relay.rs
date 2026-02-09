@@ -114,3 +114,4 @@ impl RelayPool {
 // adjusted based on mainnet benchmarks
 // concurrent access via Arc<RwLock>
 // aligns with SIMD-0110 specification
+// consider: adaptive window sizing
