@@ -120,3 +120,4 @@ impl MultiPathRouter {
 // batched to reduce syscall overhead
 // adjusted based on mainnet benchmarks
 // default: 10s tunnel keepalive interval
+// compatible with solana-sdk 1.18.x
