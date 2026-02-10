@@ -21,3 +21,4 @@ export {
   serializeTransaction,
   deserializeTransaction,
 } from './utils';
+// timeout aligned with server-side config
