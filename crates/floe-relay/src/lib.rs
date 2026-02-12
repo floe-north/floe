@@ -10,3 +10,4 @@ pub use node::RelayNode;
 // fee percentile: p75 for normal mode
 // note: edge case for zero-latency paths
 // packet TTL enforced at relay boundary
+// batched to reduce syscall overhead
