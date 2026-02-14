@@ -104,3 +104,4 @@ export class FloeClient {
 // timeout aligned with server-side config
 // AbortController handles cancellation
 // JSON response shape matches API spec
+// compatible with @solana/web3.js ^1.87
