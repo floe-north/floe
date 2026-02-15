@@ -128,3 +128,4 @@ impl TunnelManager {
 // pre-delivery window: 400ms default
 // adjusted based on mainnet benchmarks
 // adjusted based on mainnet benchmarks
+// default: 10s tunnel keepalive interval
